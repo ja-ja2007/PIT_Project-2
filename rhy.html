@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+     <link rel="stylesheet" href="rhy.css">
+
+     
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <ul>
+        <li>Name:Ria Mae V. Bonggay</li>
+        <li>Student ID:2026306841</li>
+        <li>Section:BSIT-1B</li>
+    </ul>
+
+     <img src="b073abd5-aec0-45a2-93ff-f0f1d684c554.jpg" alt="alternatetext" width="300">
+
+               
+    <h2>Assigned Problem Situation</h2>
+
+    <p>
+        An electric company records the consumption of 10 households.
+        Create a program that analyzes the consumption and counts how
+        many households consumed 100 kWh or above.
+    </p>
+    <h2>Assigned Situational Problem</h2>
+
+        <div class="problem">
+
+            <p>
+                A student records savings for 10 weeks.
+                Create a program that analyzes the savings
+                and counts how many weeks the student saved
+                ₱500 or above.
+            </p>
+
+        </div>
+
+        <hr>
+
+        <h2>Source Code</h2>
+
+        <div class="content-box">
+
+        
+
+<pre>
+#include <stdio.h>
+
+int main() {
+    int consumption[10];
+    int count = 0;
+
+    printf("Enter the electricity consumption of 10 households:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Household %d: ", i + 1);
+        scanf("%d", &consumption[i]);
+
+        if (consumption[i] >= 100) {
+            count++;
+        }
+    }
+
+    printf("\nNumber of households that consumed 100 kWh or above: %d\n", count);
+
+    return 0;
+}
+
+</pre>
+
+        </div>
+
+        <hr>
+
+        <h2>Program Output</h2>
+
+        <div class="output-box">
+
+
+           <img src="3d478cbf-5c2e-4770-9674-0890a54eeff6.jpg" alt="alternatetext" width="300">
+
+        </div>
+
+        <hr>
+
+        <a href="grouplanding.html" class="back-button">
+            Back to Group 2
+        </a>
+
+    </div>
+
+</body>
+</html>
