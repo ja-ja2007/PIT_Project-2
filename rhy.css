@@ -1,0 +1,144 @@
+*{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #1c2b45;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.7;
+}
+
+ 
+h1 {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 6px solid #f5c518;
+    border-radius: 12px;
+    letter-spacing: 2px;
+}
+ 
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border-left: 6px solid #f5c518;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+li {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+ 
+body > img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border: 5px solid #f5c518;
+    border-radius: 15px;
+}
+
+ 
+h2 {
+    color: #142d4e;
+    background-color: #f5c518;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+ 
+p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+ 
+.problem {
+    background-color: white;
+    padding: 15px 20px;
+    border-left: 6px solid #142d4e;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+ 
+.content-box {
+    background-color: #142d4e;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    border: 3px solid #f5c518;
+}
+
+pre {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    white-space: pre;
+}
+
+ 
+.output-box {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid #f5c518;
+    border-radius: 10px;
+}
+
+.output-box img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+ 
+hr {
+    border: none;
+    height: 2px;
+    background-color: #f5c518;
+    margin: 30px 0;
+}
+
+ 
+.back-button {
+    display: inline-block;
+    background-color: #142d4e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background-color: #f5c518;
+    color: #142d4e;
+}
+
+ 
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    pre {
+        font-size: 12px;
+    }
+}
