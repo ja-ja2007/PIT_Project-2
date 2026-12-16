@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jamaica Anggang - Individual PIT</title>
+    <link rel="stylesheet" href="anggang.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>PROFILE - INDIVIDUAL PIT</h1>
+
+        <hr>
+
+        <h2>Personal Information</h2>
+
+        <div class="personal-info">
+
+            <p><b>Name:</b> Jamaica S. Anggang</p>
+
+            <p><b>Student ID:</b> 2026306781</p>
+
+            <p><b>Section:</b> 1B</p>
+
+             <img src="d23e5ad5-00e8-4f14-960f-053137b89c21.jpg" alt="alternatetext" width="300">
+
+               
+            </a>
+
+        </div>
+
+        <hr>
+
+        <h2>Assigned Situational Problem</h2>
+
+        <div class="problem">
+
+            <p>
+                A student records savings for 10 weeks.
+                Create a program that analyzes the savings
+                and counts how many weeks the student saved
+                ₱500 or above.
+            </p>
+
+        </div>
+
+        <hr>
+
+        <h2>Source Code</h2>
+
+        <div class="content-box">
+
+            <h3>C Source Code</h3>
+
+<pre>
+#include <stdio.h>
+
+int main() {
+
+    int savings[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("STUDENT SAVINGS RECORD\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Enter savings for Week %d: ", i + 1);
+        scanf("%d", &savings[i]);
+    }
+
+    highest = savings[0];
+    lowest = savings[0];
+
+    for (int i = 0; i < 10; i++) {
+
+        total += savings[i];
+
+        if (savings[i] > highest) {
+            highest = savings[i];
+        }
+
+        if (savings[i] < lowest) {
+            lowest = savings[i];
+        }
+
+        if (savings[i] >= 500) {
+            count++;
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n💸💸💸💸💸SAVINGS SUMMARY💸💸💸💸💸\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Week %d: %d\n", i + 1, savings[i]);
+
+        if (savings[i] >= 500) {
+            printf("Status: Target Reached!\n");
+        } else {
+            printf("Status: Below Target.\n");
+        }
+    }
+
+    printf("\nTotal Savings: %d", total);
+    printf("\nAverage Savings: %.2f", average);
+    printf("\nHighest Savings: %d", highest);
+    printf("\nLowest Savings: %d", lowest);
+    printf("\nWeeks with 500 or above: %d\n", count);
+
+    return 0;
+}
+</pre>
+
+        </div>
+
+        <hr>
+
+        <h2>Program Output</h2>
+
+        <div class="output-box">
+
+            <h3>Screenshot of Program Output</h3>
+
+           <img src="5a1b8d43-1556-4e48-96fb-e9bc1a1683b0.jpg" alt="alternatetext" width="300">
+
+           <img src="8eddb728-45b9-45b2-991b-c66ae9a46abe.jpg" alt="alternatetext" width="300">
+
+        </div>
+
+        <hr>
+
+        <a href="grouplanding.html" class="back-button">
+            Back to Group 2
+        </a>
+
+    </div>
+
+</body>
+</html>

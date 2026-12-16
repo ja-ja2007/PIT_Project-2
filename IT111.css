@@ -1,0 +1,219 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: navy;
+    color: black;
+    line-height: 1.6;
+}
+
+
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.design {
+    color: yellow;
+    letter-spacing: 4px;
+}
+
+header h3 {
+    color: yellow;
+    margin-top: 25px;
+    letter-spacing: 3px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+header h2 {
+    font-size: 18px;
+}
+
+header p {
+    margin: 15px 0;
+}
+
+.line {
+    width: 90px;
+    height: 4px;
+    background-color: yellow;
+    margin: 18px auto;
+}
+
+
+
+.button {
+    display: inline-block;
+    background-color: yellow;
+    color: navy;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin: 15px 0 25px;
+}
+
+.button:hover {
+    background-color: white;
+}
+
+
+nav {
+    background-color: yellow;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+main {
+    padding: 20px 0;
+}
+
+section {
+    width: 90%;
+    max-width: 1100px;
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    border-top: 5px solid yellow;
+    border-radius: 5px;
+    scroll-margin-top: 15px;
+}
+
+section h2 {
+    color: navy;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffd447;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 30px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+
+
+.empathy-map {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.empathy-box {
+    border: 1px solid gray;
+    border-left: 5px solid yellow;
+    padding: 18px;
+    background-color: white;
+}
+
+.empathy-box h3 {
+    color: navy;
+    margin-bottom: 8px;
+}
+
+.guide {
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 12px;
+    color: gray;
+}
+
+
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: yellow;
+    margin: 15px 0;
+}
+
+footer a {
+    display: inline-block;
+    color: yellow;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        width: 95%;
+        padding: 18px 12px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    .empathy-map {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}   

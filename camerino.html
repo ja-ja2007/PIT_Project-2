@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Princess Alexa Camerino - Individual PIT</title>
+    <link rel="stylesheet" href="camerino.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>PROFILE - INDIVIDUAL PIT</h1>
+
+        <hr>
+
+        <h2>Personal Information</h2>
+
+        <div class="personal-info">
+
+            <p><b>Name:</b> Princess Alexa Camerino</p>
+
+            <p><b>Student ID:</b> 2026306792</p>
+
+            <p><b>Section:</b> 1B</p>
+
+             <img src="https://scontent.fceb2-1.fna.fbcdn.net/v/t39.30808-6/939739881_1638117008068481_9161847798343972380_n.jpg?stp=dst-jpg_tt6&cstp=mx751x960&ctp=s751x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEub9ocS6zyRjP8Y1jlur4nUbfdm7VzxdtRt92btXPF2wlDn6ulhtxmSG3EUdpr7E2tLtVIy_WcKdmSuPZXi1kz&_nc_ohc=f_Pqqfd1HsQQ7kNvwE7HFoK&_nc_oc=Adp4U5OFHbWLIWgXlWQtizSbwhe-nDa8aDOhuIemalvjQeh8J6RH2JQFimBYZaZ0qOo&_nc_zt=23&_nc_ht=scontent.fceb2-1.fna&_nc_gid=LY-pOoW_-omrmV2WlF755A&_nc_ss=7b3a8&oh=00_AQVOa9_SqdGhrotG0YnGUkQ1cp4-mQhLyKxZuylhUUSjhw&oe=6B26E0FF" alt="alternatetext" width="300">
+
+            
+             <p>
+                I am a responsible and determined person who loves learning.
+    I believe that every experience helps me grow and become
+    a better person. I will continue working hard to reach my goals.
+            </p>
+            </a>
+
+        </div>
+
+        <hr>
+
+        <h2>Assigned Situational Problem</h2>
+
+        <div class="problem">
+
+            <p>
+                An instructor records the quiz scores of 10 students. Create a program that analyzes the scores and counts how many students obtained 75 or above.
+
+            </p>
+
+        </div>
+
+        <hr>
+
+        <h2>Source Code</h2>
+
+        <div class="content-box">
+
+            <h3>C Source Code</h3>
+
+<pre>
+#include <stdio.h>
+
+    int main() {
+    int scores[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("QUIZ SCORE ANALYSIS\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Enter score of student %d: ", i + 1);
+        scanf("%d", &scores[i]);
+
+        total = total + scores[i];
+
+        if (i == 0) {
+            highest = scores[i];
+            lowest = scores[i];
+        } else {
+            if (scores[i] > highest) {
+                highest = scores[i];
+            }
+
+            if (scores[i] < lowest) {
+                lowest = scores[i];
+            }
+        }
+
+        if (scores[i] >= 75) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n===== RESULTS =====\n");
+
+    printf("All Scores: ");
+
+    for (int i = 0; i < 10; i++) {
+        printf("%d ", scores[i]);
+    }
+
+    printf("\nTotal: %d", total);
+    printf("\nAverage: %.2f", average);
+    printf("\nHighest Score: %d", highest);
+    printf("\nLowest Score: %d", lowest);
+    printf("\nNumber of students who scored 75 or above: %d\n", count);
+
+    return 0;
+}
+
+</pre>
+
+        </div>
+
+        <hr>
+
+        <h2>Program Output</h2>
+
+        <div class="output-box">
+
+
+           <img src="Screenshot 2026-12-15 170226.png" alt="alternatetext" width="300">
+
+        </div>
+
+        <hr>
+
+        <a href="group landing.html" class="back-button">
+            Back to Group 2
+        </a>
+
+    </div>
+
+</body>
+</html>
